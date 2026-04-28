@@ -1,0 +1,9 @@
+google-genai
+playwright
+playwright-stealth
+python-dotenv
+Pillow
+faker
+undetected-chromedriver
+pyperclip
+psutil
